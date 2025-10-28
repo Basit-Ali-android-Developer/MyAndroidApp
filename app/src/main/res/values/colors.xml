@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="sky_blue">#00B4DB</color>
+    <color name="parrot_green">#00E676</color>
+    <color name="dark_blue">#4A00E0</color>
+    <color name="blue">#2575FC</color>
+
+    <color name="switch_on_thumb">#2196F3</color> <!-- purple -->
+    <color name="switch_on_track">#A66A11CB</color>
+    <color name="switch_off_thumb">#BDBDBD</color>
+    <color name="switch_off_track">#E0E0E0</color>
+
+    <color name="purple">#6A11CB</color>
+    <color name="orange">#FF9800</color>
+    <color name="light_blue">#2196F3</color>
+    <color name="green">#4CAF50</color>
+    <color name="pink">#E91E63</color>
+    <color name="yellow">#FFFF00</color>
+    <color name="grey_light">#E0E0E0</color>
+    <color name="grey_medium">#BDBDBD</color>
+    <color name="grey_dark">#9E9E9E</color>
+
+
+</resources>

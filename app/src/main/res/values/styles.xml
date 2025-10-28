@@ -1,0 +1,9 @@
+<resources>
+    <style name="WhiteSpinnerTheme" parent="ThemeOverlay.AppCompat.Light">
+        <!-- Makes spinner arrow (dropdown icon) white -->
+        <item name="android:colorControlNormal">@android:color/white</item>
+
+        <!-- Makes selected spinner text white -->
+        <item name="android:textColor">@android:color/white</item>
+    </style>
+</resources>
